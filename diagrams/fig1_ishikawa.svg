@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" font-family="Inter, sans-serif">
+  <!-- Fondo dark mode -->
+  <rect width="900" height="480" fill="#0B1B2D" rx="6"/>
+  
+  <!-- Título -->
+  <text x="450" y="30" fill="#E6EEF8" font-size="14" font-weight="600" letter-spacing="2" text-anchor="middle">DIAGRAMA ISHIKAWA · CAUSA RAÍZ DE LA TASA DE DEFECTOS EN SOFTNOVA S.A.S.</text>
+  
+  <!-- Espina central -->
+  <line x1="80" y1="260" x2="730" y2="260" stroke="#3B82F6" stroke-width="3"/>
+  
+  <!-- Cabeza del pez (efecto) -->
+  <polygon points="730,250 730,270 760,260" fill="#3B82F6"/>
+  <rect x="760" y="225" width="120" height="70" rx="6" fill="#1E3A5F" stroke="#60A5FA" stroke-width="1.5"/>
+  <text x="820" y="252" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">EFECTO</text>
+  <text x="820" y="270" fill="#93C5FD" font-size="9" text-anchor="middle">Tasa de defectos</text>
+  <text x="820" y="283" fill="#93C5FD" font-size="9" text-anchor="middle">duplicada en 3 sprints</text>
+  
+  <!-- ============================================== -->
+  <!-- 6 espinas: 3 arriba, 3 abajo -->
+  <!-- ============================================== -->
+  
+  <!-- Espina 1 arriba-izq: PERSONAS -->
+  <line x1="170" y1="260" x2="220" y2="100" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="155" y="75" width="135" height="22" rx="3" fill="#1E40AF"/>
+  <text x="222" y="90" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">PERSONAS</text>
+  <!-- subcausas -->
+  <line x1="192" y1="195" x2="222" y2="195" stroke="#93C5FD" stroke-width="1"/>
+  <text x="227" y="198" fill="#CBD5E1" font-size="9">Ausencia de responsables definidos</text>
+  <line x1="203" y1="160" x2="233" y2="160" stroke="#93C5FD" stroke-width="1"/>
+  <text x="238" y="163" fill="#CBD5E1" font-size="9">Falta de capacitación en ISO 9001</text>
+  <line x1="214" y1="125" x2="244" y2="125" stroke="#93C5FD" stroke-width="1"/>
+  <text x="249" y="128" fill="#CBD5E1" font-size="9">Roles de calidad sin formalizar</text>
+  
+  <!-- Espina 2 arriba-centro: PROCESOS -->
+  <line x1="380" y1="260" x2="420" y2="100" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="358" y="75" width="135" height="22" rx="3" fill="#1E40AF"/>
+  <text x="425" y="90" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">PROCESOS</text>
+  <line x1="394" y1="195" x2="424" y2="195" stroke="#93C5FD" stroke-width="1"/>
+  <text x="429" y="198" fill="#CBD5E1" font-size="9">Sin acciones correctivas documentadas</text>
+  <line x1="402" y1="160" x2="432" y2="160" stroke="#93C5FD" stroke-width="1"/>
+  <text x="437" y="163" fill="#CBD5E1" font-size="9">Procedimientos no estandarizados</text>
+  <line x1="411" y1="125" x2="441" y2="125" stroke="#93C5FD" stroke-width="1"/>
+  <text x="446" y="128" fill="#CBD5E1" font-size="9">PDCA no implementado</text>
+  
+  <!-- Espina 3 arriba-derecha: HERRAMIENTAS -->
+  <line x1="590" y1="260" x2="620" y2="100" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="558" y="75" width="135" height="22" rx="3" fill="#1E40AF"/>
+  <text x="625" y="90" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">HERRAMIENTAS</text>
+  <line x1="599" y1="195" x2="629" y2="195" stroke="#93C5FD" stroke-width="1"/>
+  <text x="634" y="198" fill="#CBD5E1" font-size="9">Sin software de trazabilidad</text>
+  <line x1="606" y1="160" x2="636" y2="160" stroke="#93C5FD" stroke-width="1"/>
+  <text x="641" y="163" fill="#CBD5E1" font-size="9">Reportes manuales en Excel</text>
+  <line x1="612" y1="125" x2="642" y2="125" stroke="#93C5FD" stroke-width="1"/>
+  <text x="647" y="128" fill="#CBD5E1" font-size="9">Ausencia de dashboard de KPIs</text>
+  
+  <!-- Espina 4 abajo-izq: MÉTRICAS -->
+  <line x1="170" y1="260" x2="220" y2="420" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="155" y="423" width="135" height="22" rx="3" fill="#1E40AF"/>
+  <text x="222" y="438" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">MÉTRICAS</text>
+  <line x1="192" y1="325" x2="222" y2="325" stroke="#93C5FD" stroke-width="1"/>
+  <text x="227" y="328" fill="#CBD5E1" font-size="9">Indicadores de producto inactivos</text>
+  <line x1="203" y1="360" x2="233" y2="360" stroke="#93C5FD" stroke-width="1"/>
+  <text x="238" y="363" fill="#CBD5E1" font-size="9">Sin defect density medido</text>
+  <line x1="214" y1="395" x2="244" y2="395" stroke="#93C5FD" stroke-width="1"/>
+  <text x="249" y="398" fill="#CBD5E1" font-size="9">Sin defect leakage al cliente</text>
+  
+  <!-- Espina 5 abajo-centro: DOCUMENTACIÓN -->
+  <line x1="380" y1="260" x2="420" y2="420" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="358" y="423" width="135" height="22" rx="3" fill="#1E40AF"/>
+  <text x="425" y="438" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">DOCUMENTACIÓN</text>
+  <line x1="394" y1="325" x2="424" y2="325" stroke="#93C5FD" stroke-width="1"/>
+  <text x="429" y="328" fill="#CBD5E1" font-size="9">Poca trazabilidad de no conformidades</text>
+  <line x1="402" y1="360" x2="432" y2="360" stroke="#93C5FD" stroke-width="1"/>
+  <text x="437" y="363" fill="#CBD5E1" font-size="9">Auditoría sin registros formales</text>
+  <line x1="411" y1="395" x2="441" y2="395" stroke="#93C5FD" stroke-width="1"/>
+  <text x="446" y="398" fill="#CBD5E1" font-size="9">Manuales de calidad desactualizados</text>
+  
+  <!-- Espina 6 abajo-derecha: GESTIÓN -->
+  <line x1="590" y1="260" x2="620" y2="420" stroke="#60A5FA" stroke-width="2"/>
+  <rect x="558" y="423" width="135" height="22" rx="3" fill="#1E40AF"/>
+  <text x="625" y="438" fill="#FFFFFF" font-size="11" font-weight="600" text-anchor="middle">GESTIÓN</text>
+  <line x1="599" y1="325" x2="629" y2="325" stroke="#93C5FD" stroke-width="1"/>
+  <text x="634" y="328" fill="#CBD5E1" font-size="9">Sin revisión por la dirección (9.3)</text>
+  <line x1="606" y1="360" x2="636" y2="360" stroke="#93C5FD" stroke-width="1"/>
+  <text x="641" y="363" fill="#CBD5E1" font-size="9">Auditorías sin periodicidad fija</text>
+  <line x1="612" y1="395" x2="642" y2="395" stroke="#93C5FD" stroke-width="1"/>
+  <text x="647" y="398" fill="#CBD5E1" font-size="9">Falta de enfoque basado en riesgos</text>
+  
+  <!-- Inicio del pez -->
+  <circle cx="80" cy="260" r="4" fill="#3B82F6"/>
+  
+  <!-- Pie -->
+  <text x="450" y="465" fill="#64748B" font-size="9" text-anchor="middle" font-style="italic">Análisis de causa-raíz aplicado al caso SoftNova S.A.S. siguiendo la metodología 6M de Ishikawa adaptada al desarrollo de software.</text>
+</svg>

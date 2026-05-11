@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" font-family="Inter, sans-serif">
+  <!-- Fondo dark mode -->
+  <rect width="900" height="460" fill="#0B1B2D" rx="6"/>
+  
+  <!-- Título -->
+  <text x="450" y="32" fill="#E6EEF8" font-size="14" font-weight="600" letter-spacing="2" text-anchor="middle">TABLERO DE INDICADORES PROPUESTO · SOFTNOVA S.A.S. · LÍNEA BASE Q3-Q4 2026</text>
+  
+  <defs>
+    <linearGradient id="ddGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="dlGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="isoGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- ============ INDICADOR 1: DEFECT DENSITY (KPI-01) ============ -->
+  <rect x="30" y="60" width="270" height="370" rx="6" fill="#0F2440" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="30" y="60" width="270" height="34" rx="6" fill="#1E40AF"/>
+  <rect x="30" y="84" width="270" height="10" fill="#1E40AF"/>
+  <text x="46" y="82" fill="#FFFFFF" font-size="11" font-weight="700" letter-spacing="1">KPI-01 · DEFECT DENSITY</text>
+  
+  <!-- Gauge circular: 3.4 def/KLOC sobre escala 0-5 = 68% del aro -->
+  <circle cx="165" cy="170" r="58" fill="none" stroke="#1E3A5F" stroke-width="10"/>
+  <circle cx="165" cy="170" r="58" fill="none" stroke="url(#ddGrad)" stroke-width="10" 
+          stroke-dasharray="248 365" stroke-dashoffset="0" 
+          transform="rotate(-90 165 170)" stroke-linecap="round"/>
+  <text x="165" y="166" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">3.4</text>
+  <text x="165" y="184" fill="#93C5FD" font-size="9" text-anchor="middle">def / KLOC</text>
+  
+  <!-- Fórmula -->
+  <rect x="46" y="245" width="238" height="50" rx="3" fill="#0B1B2D" stroke="#3B82F6" stroke-width="0.5"/>
+  <text x="56" y="262" fill="#60A5FA" font-size="9" font-weight="600" letter-spacing="0.5">FÓRMULA</text>
+  <text x="56" y="280" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">DD = Σdefectos × 1000</text>
+  <text x="56" y="290" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">         ──────────────</text>
+  <text x="200" y="280" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace"></text>
+  <text x="118" y="306" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">       LOC</text>
+  
+  <!-- Datos -->
+  <text x="46" y="333" fill="#93C5FD" font-size="9" font-weight="600">RESPONSABLE</text>
+  <text x="46" y="346" fill="#E6EEF8" font-size="10">Líder de QA</text>
+  
+  <text x="46" y="365" fill="#93C5FD" font-size="9" font-weight="600">FRECUENCIA</text>
+  <text x="46" y="378" fill="#E6EEF8" font-size="10">Por sprint (2 semanas)</text>
+  
+  <text x="46" y="397" fill="#93C5FD" font-size="9" font-weight="600">META</text>
+  <text x="46" y="410" fill="#E6EEF8" font-size="10">≤ 2.0 def/KLOC en 6 meses</text>
+  
+  <!-- ============ INDICADOR 2: DEFECT LEAKAGE (KPI-02) ============ -->
+  <rect x="315" y="60" width="270" height="370" rx="6" fill="#0F2440" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="315" y="60" width="270" height="34" rx="6" fill="#0E7490"/>
+  <rect x="315" y="84" width="270" height="10" fill="#0E7490"/>
+  <text x="331" y="82" fill="#FFFFFF" font-size="11" font-weight="700" letter-spacing="1">KPI-02 · DEFECT LEAKAGE</text>
+  
+  <!-- Gauge -->
+  <circle cx="450" cy="170" r="58" fill="none" stroke="#1E3A5F" stroke-width="10"/>
+  <circle cx="450" cy="170" r="58" fill="none" stroke="url(#dlGrad)" stroke-width="10" 
+          stroke-dasharray="80 365" stroke-dashoffset="0" 
+          transform="rotate(-90 450 170)" stroke-linecap="round"/>
+  <text x="450" y="166" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">22%</text>
+  <text x="450" y="184" fill="#67E8F9" font-size="9" text-anchor="middle">fuga al cliente</text>
+  
+  <rect x="331" y="245" width="238" height="50" rx="3" fill="#0B1B2D" stroke="#06B6D4" stroke-width="0.5"/>
+  <text x="341" y="262" fill="#67E8F9" font-size="9" font-weight="600" letter-spacing="0.5">FÓRMULA</text>
+  <text x="341" y="280" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">DL = def_prod × 100</text>
+  <text x="341" y="290" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">       ────────────</text>
+  <text x="395" y="306" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">def_total</text>
+  
+  <text x="331" y="333" fill="#67E8F9" font-size="9" font-weight="600">RESPONSABLE</text>
+  <text x="331" y="346" fill="#E6EEF8" font-size="10">QA Engineer + Soporte</text>
+  
+  <text x="331" y="365" fill="#67E8F9" font-size="9" font-weight="600">FRECUENCIA</text>
+  <text x="331" y="378" fill="#E6EEF8" font-size="10">Mensual (post-release)</text>
+  
+  <text x="331" y="397" fill="#67E8F9" font-size="9" font-weight="600">META</text>
+  <text x="331" y="410" fill="#E6EEF8" font-size="10">≤ 10% en 6 meses</text>
+  
+  <!-- ============ INDICADOR 3: ISO COMPLIANCE (KPI-03) ============ -->
+  <rect x="600" y="60" width="270" height="370" rx="6" fill="#0F2440" stroke="#1E3A5F" stroke-width="1"/>
+  <rect x="600" y="60" width="270" height="34" rx="6" fill="#5B21B6"/>
+  <rect x="600" y="84" width="270" height="10" fill="#5B21B6"/>
+  <text x="616" y="82" fill="#FFFFFF" font-size="11" font-weight="700" letter-spacing="1">KPI-03 · % CUMPLIM. ISO 9001</text>
+  
+  <!-- Gauge -->
+  <circle cx="735" cy="170" r="58" fill="none" stroke="#1E3A5F" stroke-width="10"/>
+  <circle cx="735" cy="170" r="58" fill="none" stroke="url(#isoGrad)" stroke-width="10" 
+          stroke-dasharray="153 365" stroke-dashoffset="0" 
+          transform="rotate(-90 735 170)" stroke-linecap="round"/>
+  <text x="735" y="166" fill="#FFFFFF" font-size="22" font-weight="700" text-anchor="middle">42%</text>
+  <text x="735" y="184" fill="#C4B5FD" font-size="9" text-anchor="middle">cláus. cumplidas</text>
+  
+  <rect x="616" y="245" width="238" height="50" rx="3" fill="#0B1B2D" stroke="#8B5CF6" stroke-width="0.5"/>
+  <text x="626" y="262" fill="#C4B5FD" font-size="9" font-weight="600" letter-spacing="0.5">FÓRMULA</text>
+  <text x="626" y="280" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">%C = cláus_OK × 100</text>
+  <text x="626" y="290" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">      ─────────────</text>
+  <text x="676" y="306" fill="#E6EEF8" font-size="11" font-family="JetBrainsMono, monospace">cláus_totales</text>
+  
+  <text x="616" y="333" fill="#C4B5FD" font-size="9" font-weight="600">RESPONSABLE</text>
+  <text x="616" y="346" fill="#E6EEF8" font-size="10">Auditor interno designado</text>
+  
+  <text x="616" y="365" fill="#C4B5FD" font-size="9" font-weight="600">FRECUENCIA</text>
+  <text x="616" y="378" fill="#E6EEF8" font-size="10">Trimestral</text>
+  
+  <text x="616" y="397" fill="#C4B5FD" font-size="9" font-weight="600">META</text>
+  <text x="616" y="410" fill="#E6EEF8" font-size="10">≥ 90% para certificación</text>
+  
+  <!-- Pie -->
+  <text x="450" y="450" fill="#64748B" font-size="8.5" text-anchor="middle" font-style="italic">Valores actuales reflejan línea base estimada de SoftNova S.A.S. tras la auditoría interna. Metas alineadas con ISO 9001:2015 y modelo ISO/IEC 25010.</text>
+</svg>
